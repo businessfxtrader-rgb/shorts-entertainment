@@ -4240,5 +4240,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "「目白押し」を押してるのは誰？",
+    "topics": [
+      "3位 一目置く:囲碁で弱い側が先に石を置く",
+      "2位 破天荒:唐代の科挙で合格者ゼロの地方を指した",
+      "1位 しのぎを削る:刀の側面しのぎが削れるほどの斬り合い"
+    ],
+    "date": "2026-11-29",
+    "publishedAt": "2026-12-02T03:00:00.000Z",
+    "videoId": "gxn_6JWHHj8",
+    "category": "語源",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "九州そら",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
