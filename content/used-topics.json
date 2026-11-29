@@ -4263,5 +4263,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "停電したとき冷蔵庫は開けないが正解な理由",
+    "topics": [
+      "冷蔵庫は閉めておけば約4時間は庫内が冷たい/冷凍庫は満杯なら約48時間もつ/正体は開閉を控えて冷気を逃がさないこと"
+    ],
+    "date": "2026-11-29",
+    "publishedAt": "2026-12-02T09:00:00.000Z",
+    "videoId": "jP2RYiAdSlo",
+    "category": "防災",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "もち子さん",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
