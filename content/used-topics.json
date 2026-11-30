@@ -4305,5 +4305,28 @@
     "sequelOf": "Ebj8PyU9q88",
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "首長竜じゃない？恐竜の化石が語る意外な素顔3選",
+    "topics": [
+      "3位 ティラノサウルス:10代で1日約2キロ増える急成長",
+      "2位 ミクロラプトル:4枚の翼を持つ小型恐竜",
+      "1位 スピノサウルス:泳ぐ巨大肉食恐竜"
+    ],
+    "date": "2026-11-30",
+    "publishedAt": "2026-12-03T09:00:00.000Z",
+    "videoId": "RRsb7_fdiGM",
+    "category": "恐竜",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "春日部つむぎ",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
