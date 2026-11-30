@@ -4284,5 +4284,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "カルピスの名前、実はどこの言葉？",
+    "topics": [
+      "創業者が内モンゴルで発酵乳に出会い元気を取り戻した/発売は1919年7月7日の七夕で青い水玉は天の川がモチーフ/名前はカルシウムのカルとサンスクリット語のサルピスの合成"
+    ],
+    "date": "2026-11-30",
+    "publishedAt": "2026-12-03T03:00:00.000Z",
+    "videoId": "M5uV3xbt25k",
+    "category": "誕生秘話",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "中部つるぎ",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": "Ebj8PyU9q88",
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
