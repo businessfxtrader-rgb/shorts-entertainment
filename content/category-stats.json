@@ -42,10 +42,10 @@
     "avgRetentionPercentage": 42.8
   },
   "ライフハック": {
-    "totalViews": 7492,
+    "totalViews": 7493,
     "videoCount": 9,
     "format": "ranking",
-    "avgViews": 832,
+    "avgViews": 833,
     "avgRetentionPercentage": 51.8
   },
   "心理学": {
@@ -63,7 +63,7 @@
     "avgRetentionPercentage": 56.3
   },
   "人体": {
-    "totalViews": 11648,
+    "totalViews": 11651,
     "videoCount": 13,
     "format": "ranking",
     "avgViews": 896,
@@ -98,7 +98,7 @@
     "avgRetentionPercentage": 46.7
   },
   "日本": {
-    "totalViews": 8865,
+    "totalViews": 8866,
     "videoCount": 9,
     "format": "qa",
     "avgViews": 985,
@@ -112,7 +112,7 @@
     "avgRetentionPercentage": 57.1
   },
   "グルメ": {
-    "totalViews": 4017,
+    "totalViews": 4018,
     "videoCount": 7,
     "format": "qa",
     "avgViews": 574,
@@ -126,7 +126,7 @@
     "avgRetentionPercentage": 70.4
   },
   "二択扉": {
-    "totalViews": 5616,
+    "totalViews": 5618,
     "videoCount": 6,
     "format": "choice",
     "avgViews": 936,
@@ -169,9 +169,9 @@
   },
   "恐竜": {
     "totalViews": 3026,
-    "videoCount": 4,
+    "videoCount": 5,
     "format": "ranking",
-    "avgViews": 757,
+    "avgViews": 605,
     "avgRetentionPercentage": 55.8
   },
   "植物": {
@@ -210,7 +210,7 @@
     "avgRetentionPercentage": 49.9
   },
   "遺跡": {
-    "totalViews": 2919,
+    "totalViews": 2921,
     "videoCount": 4,
     "format": "ranking",
     "avgViews": 730,
@@ -238,21 +238,21 @@
     "avgRetentionPercentage": 170
   },
   "もしも": {
-    "totalViews": 1406,
+    "totalViews": 1409,
     "videoCount": 3,
     "format": "simulation",
-    "avgViews": 469,
+    "avgViews": 470,
     "avgRetentionPercentage": 62.7
   },
   "単位": {
-    "totalViews": 2242,
+    "totalViews": 2243,
     "videoCount": 3,
     "format": "qa",
-    "avgViews": 747,
+    "avgViews": 748,
     "avgRetentionPercentage": 103.7
   },
   "音": {
-    "totalViews": 1457,
+    "totalViews": 1459,
     "videoCount": 3,
     "format": "qa",
     "avgViews": 486,
@@ -266,10 +266,10 @@
     "avgRetentionPercentage": 38.9
   },
   "乗り物": {
-    "totalViews": 997,
+    "totalViews": 1171,
     "videoCount": 2,
     "format": "ranking",
-    "avgViews": 499,
+    "avgViews": 586,
     "avgRetentionPercentage": 74.8
   },
   "祭り": {
