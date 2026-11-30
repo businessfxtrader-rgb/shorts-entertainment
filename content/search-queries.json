@@ -1,41 +1,53 @@
 {
-  "periodStart": "2026-10-24",
-  "periodEnd": "2026-11-23",
+  "periodStart": "2026-10-31",
+  "periodEnd": "2026-11-30",
   "queries": [
     {
       "query": "ドアを選んでください",
-      "views": 34
+      "views": 52
     },
     {
       "query": "アーチェリー 美人",
-      "views": 16
+      "views": 13
     },
     {
-      "query": "バレンティナ アーチェリー",
-      "views": 13
+      "query": "ほっと一息チャンネル",
+      "views": 11
     },
     {
       "query": "からかい上手の高木さん",
       "views": 10
     },
     {
-      "query": "ほっと一息チャンネル",
+      "query": "扉を選んでください",
       "views": 9
     },
     {
-      "query": "扉を選んでください",
-      "views": 8
+      "query": "バレンティナ アーチェリー",
+      "views": 7
+    },
+    {
+      "query": "メートル",
+      "views": 7
+    },
+    {
+      "query": "手話通訳者全国統一試験 場面通訳",
+      "views": 6
     },
     {
       "query": "犬爪切り方",
       "views": 6
     },
     {
-      "query": "asmr",
+      "query": "ちろぴの",
       "views": 5
     },
     {
-      "query": "ちろぴの",
+      "query": "ともき",
+      "views": 5
+    },
+    {
+      "query": "村祭り",
       "views": 5
     },
     {
@@ -47,27 +59,27 @@
       "views": 5
     },
     {
+      "query": "asmr",
+      "views": 4
+    },
+    {
+      "query": "まさかのミステリー",
+      "views": 4
+    },
+    {
+      "query": "堀大輔",
+      "views": 4
+    },
+    {
       "query": "津田 長袖をください",
       "views": 4
     },
     {
-      "query": "語源",
+      "query": "退職",
       "views": 4
     },
     {
       "query": "gs400 コール",
-      "views": 3
-    },
-    {
-      "query": "すなまい先生",
-      "views": 3
-    },
-    {
-      "query": "そがちゃんねる",
-      "views": 3
-    },
-    {
-      "query": "ともき",
       "views": 3
     },
     {
@@ -79,29 +91,17 @@
       "views": 3
     },
     {
-      "query": "スクイーズ",
-      "views": 3
-    },
-    {
       "query": "トロイの木馬",
       "views": 3
     },
     {
-      "query": "ブルーシー心霊",
-      "views": 3
-    },
-    {
-      "query": "マーラータン",
+      "query": "ドズル社",
       "views": 3
     },
     {
       "query": "ワンタイムパッド",
       "views": 3
-    },
-    {
-      "query": "中井亜美",
-      "views": 3
     }
   ],
-  "updatedAt": "2026-11-23T06:15:09.965Z"
+  "updatedAt": "2026-11-30T06:45:07.252Z"
 }
