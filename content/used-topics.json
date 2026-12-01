@@ -4351,5 +4351,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "もし紙幣という概念がなかったら？",
+    "topics": [
+      "紙幣以前は重い硬貨が主役だった",
+      "10世紀の中国で世界初の紙幣が誕生",
+      "紙幣がなければ巨額の取引も国家運営も止まる"
+    ],
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-04T09:00:00.000Z",
+    "videoId": "omFJbCBRhpE",
+    "category": "歴史",
+    "format": "simulation",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "麒ヶ島宗麟",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
