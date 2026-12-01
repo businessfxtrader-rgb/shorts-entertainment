@@ -4328,5 +4328,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "【閲覧注意】空を見張る仕事の裏側3選",
+    "topics": [
+      "第3位 氷の彫刻師:氷を削り急ぐ理由",
+      "第2位 航路水先案内人:大型船を港へ導く",
+      "第1位 香り調合師:数千の香りを鼻で覚える"
+    ],
+    "date": "2026-12-01",
+    "publishedAt": "2026-12-04T03:00:00.000Z",
+    "videoId": "BzYGJolAfDM",
+    "category": "職業",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "Voidoll",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
