@@ -4374,5 +4374,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "1円玉が光速で衝突したら、何が起きる？",
+    "topics": [
+      "光速の99％で広島型原爆約9個分",
+      "光速の99.99％で約100個分",
+      "光速との差1兆分の1未満で約140万個分"
+    ],
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-05T03:00:00.000Z",
+    "videoId": "1aQDteYhzGg",
+    "category": "宇宙",
+    "format": "simulation",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "Voidoll",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
