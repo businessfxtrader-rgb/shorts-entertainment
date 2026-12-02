@@ -4397,5 +4397,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "モールス信号が暗号じゃない理由とは？暗号3選",
+    "topics": [
+      "3位 モールス信号:暗号ではなく符号で誰でも解読できる",
+      "2位 エニグマ:約159垓通りの設定でも自分自身には変換されない",
+      "1位 ワンタイムパッド:使い捨ての乱数鍵で理論上解読不能"
+    ],
+    "date": "2026-12-02",
+    "publishedAt": "2026-12-05T09:00:00.000Z",
+    "videoId": "BJvCGuDNIgc",
+    "category": "暗号",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "四国めたん",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
