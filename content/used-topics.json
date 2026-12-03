@@ -4441,5 +4441,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "夜中に目が覚めるのは異常じゃない？睡眠の雑学3選",
+    "topics": [
+      "3位 夢:一晩に約2時間見るのに起床10分で約9割忘れる",
+      "2位 体内時計:約24時間10分で光が毎朝リセットする",
+      "1位 第一夜効果:初めての場所では左脳が見張り番になる"
+    ],
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-06T09:00:00.000Z",
+    "videoId": "Y20ycP2Odeo",
+    "category": "睡眠",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "四国めたん",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
