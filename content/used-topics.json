@@ -4420,5 +4420,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "床に落ちた花粉が光る？植物の3選【閲覧注意】",
+    "topics": [
+      "スズランは花瓶の水まで有毒/ヒガンバナの球根は有毒でモグラ除けに植えられた/ジャガイモの芽と緑の皮にソラニンが含まれる"
+    ],
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-06T03:00:00.000Z",
+    "videoId": "I3wxxH62gQ8",
+    "category": "植物",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "Voidoll",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
