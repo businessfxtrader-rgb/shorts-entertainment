@@ -4464,5 +4464,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "駅の仕組みに隠れた工夫3選、知ってた？",
+    "topics": [
+      "線路の砂利は何のため/レールの継ぎ目の隙間は何のため/発車メロディが流れる本当の理由"
+    ],
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-07T03:00:00.000Z",
+    "videoId": "lvnpSV8o1aE",
+    "category": "電車",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "青山龍星",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
