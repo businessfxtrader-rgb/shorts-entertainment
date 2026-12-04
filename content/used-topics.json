@@ -4485,5 +4485,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "星座の形はなぜ天文学者が決めたのか？星座3選",
+    "topics": [
+      "北斗七星から北極星を探せる/オリオン座のベテルギウスは赤くリゲルは青白い星の色と温度の関係/星座は1922年に88個、1928年に境界線が決まった"
+    ],
+    "date": "2026-12-04",
+    "publishedAt": "2026-12-07T09:00:00.000Z",
+    "videoId": "4VDoDJlfa5c",
+    "category": "星座",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "雨晴はう",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
