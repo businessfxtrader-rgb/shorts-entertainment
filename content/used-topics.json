@@ -4506,5 +4506,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "夜に見ないで？首なし馬より怖い神輿の話",
+    "topics": [
+      "神輿は神様の乗り物で重さ約1トン/ぶつけ合う喧嘩祭りがある/正体は神様を揺さぶり力を高める儀式"
+    ],
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-08T03:00:00.000Z",
+    "videoId": "mO5MRxAhAKA",
+    "category": "祭り",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "雀松朱司",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
