@@ -4527,5 +4527,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "砂浜を走るボート？世界の変わった競技3選",
+    "topics": [
+      "3位 ウォーターメロンではなく妻運び競争:フィンランド発祥、ゴールで妻の体重分のビール",
+      "2位 チーズ転がし:英国の急斜面を転がるチーズを追う",
+      "1位 ブーツ投げ:世界各地の郷土競技の紹介"
+    ],
+    "date": "2026-12-05",
+    "publishedAt": "2026-12-08T09:00:00.000Z",
+    "videoId": "4nn4HwT5fHk",
+    "category": "競技",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "黒沢冴白",
+    "pdcaVersion": 7,
+    "realPhotoInHook": false,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
