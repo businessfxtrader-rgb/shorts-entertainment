@@ -4573,5 +4573,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "樹齢数百年の盆栽が受け継がれる理由とは？",
+    "topics": [
+      "盆栽は鉢が小さいのに数百年生きる/根を切る植え替えが若返りの鍵/受け継ぐ人がいて命がつながる"
+    ],
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-09T09:00:00.000Z",
+    "videoId": "ereai_5_opI",
+    "category": "盆栽",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "東北ずん子",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
