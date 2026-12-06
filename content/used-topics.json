@@ -4550,5 +4550,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "落語のオチ、笑う前に分かる仕掛け3選",
+    "topics": [
+      "3位 時そば:時刻を聞く一言で勘定をごまかす、ごまかしの型",
+      "2位 まんじゅうこわい:怖いと言いながら逆に食べ尽くす逆転オチ",
+      "1位 目黒のさんま:殿様の世間知らずを笑う、身分差のオチ"
+    ],
+    "date": "2026-12-06",
+    "publishedAt": "2026-12-09T03:00:00.000Z",
+    "videoId": "nlN5zE4EHrI",
+    "category": "落語",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "東北ずん子",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
