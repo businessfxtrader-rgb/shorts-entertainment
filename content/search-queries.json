@@ -1,17 +1,21 @@
 {
-  "periodStart": "2026-10-31",
-  "periodEnd": "2026-11-30",
+  "periodStart": "2026-11-07",
+  "periodEnd": "2026-12-07",
   "queries": [
     {
       "query": "ドアを選んでください",
-      "views": 52
+      "views": 36
+    },
+    {
+      "query": "ほっと一息チャンネル",
+      "views": 30
     },
     {
       "query": "アーチェリー 美人",
       "views": 13
     },
     {
-      "query": "ほっと一息チャンネル",
+      "query": "目白押し",
       "views": 11
     },
     {
@@ -19,19 +23,11 @@
       "views": 10
     },
     {
-      "query": "扉を選んでください",
-      "views": 9
-    },
-    {
-      "query": "バレンティナ アーチェリー",
-      "views": 7
-    },
-    {
       "query": "メートル",
       "views": 7
     },
     {
-      "query": "手話通訳者全国統一試験 場面通訳",
+      "query": "扉を選んでください",
       "views": 6
     },
     {
@@ -40,10 +36,6 @@
     },
     {
       "query": "ちろぴの",
-      "views": 5
-    },
-    {
-      "query": "ともき",
       "views": 5
     },
     {
@@ -59,15 +51,15 @@
       "views": 5
     },
     {
-      "query": "asmr",
+      "query": "valentina acosta giraldo",
+      "views": 4
+    },
+    {
+      "query": "ともき",
       "views": 4
     },
     {
       "query": "まさかのミステリー",
-      "views": 4
-    },
-    {
-      "query": "堀大輔",
       "views": 4
     },
     {
@@ -83,14 +75,6 @@
       "views": 3
     },
     {
-      "query": "ぽっぴんず",
-      "views": 3
-    },
-    {
-      "query": "オっぱイをみせる",
-      "views": 3
-    },
-    {
       "query": "トロイの木馬",
       "views": 3
     },
@@ -101,7 +85,23 @@
     {
       "query": "ワンタイムパッド",
       "views": 3
+    },
+    {
+      "query": "中井亜美",
+      "views": 3
+    },
+    {
+      "query": "幽遊白書最終回",
+      "views": 3
+    },
+    {
+      "query": "手話通訳者全国統一試験 場面通訳",
+      "views": 3
+    },
+    {
+      "query": "笑ってはいけない",
+      "views": 3
     }
   ],
-  "updatedAt": "2026-11-30T06:45:07.252Z"
+  "updatedAt": "2026-12-07T06:44:54.834Z"
 }
