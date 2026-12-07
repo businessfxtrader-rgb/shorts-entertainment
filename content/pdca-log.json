@@ -395,5 +395,112 @@
       "v3の細かいカット切り替え(約3秒ごと)が平均視聴率に影響していないか、カット数1〜3で動画ごとに記録しエンゲージ率・平均視聴率と比較できるようにする。",
       "重みを上げたジャンルが9本中0本だったため、ジャンル選択の重み付けが実際に反映されているか、抽選ロジックと直近の選択ログを確認する。"
     ]
+  },
+  {
+    "type": "review",
+    "at": "2026-12-07T10:14:28.106Z",
+    "judgedVersion": 7,
+    "judgement": "明確な差なし",
+    "analysis": "v7は10本で再生中央値934.5回(v6は941回、v1は953回)と横ばいで、最高も1061回でv6の1065回と同水準、従来の約1000回の帯を超えていない。平均視聴率は56.9%(v6は51.2%)、エンゲージ率は0.283(v6は0.365)で一貫した改善はなく、本数も少ない。重みを上げた深海・生態・昆虫は10本中0本で、グルメも出ておらず、ジャンル効果は未検証のまま。下位の語源220回・職業176回・もしも90回は休止していないジャンルの偶発的な低下とみられる。",
+    "metrics": {
+      "0": {
+        "count": 118,
+        "medianViews": 871,
+        "maxViews": 1445,
+        "medianEngagedRate": 0.255,
+        "medianAPV": 48,
+        "medianLikesPer1000": 3.5,
+        "totalComments": 615,
+        "totalShares": 6,
+        "totalSubscribersGained": 22
+      },
+      "1": {
+        "count": 29,
+        "medianViews": 953,
+        "maxViews": 1121,
+        "medianEngagedRate": 0.31,
+        "medianAPV": 64.4,
+        "medianLikesPer1000": 3.1,
+        "totalComments": 33,
+        "totalShares": 1,
+        "totalSubscribersGained": 10
+      },
+      "2": {
+        "count": 1,
+        "medianViews": 341,
+        "maxViews": 341,
+        "medianEngagedRate": null,
+        "medianAPV": null,
+        "medianLikesPer1000": 5.9,
+        "totalComments": 1,
+        "totalShares": 0,
+        "totalSubscribersGained": 0
+      },
+      "3": {
+        "count": 27,
+        "medianViews": 956,
+        "maxViews": 1180,
+        "medianEngagedRate": 0.292,
+        "medianAPV": 53.7,
+        "medianLikesPer1000": 3.5,
+        "totalComments": 33,
+        "totalShares": 0,
+        "totalSubscribersGained": 3
+      },
+      "4": {
+        "count": 20,
+        "medianViews": 701,
+        "maxViews": 1584,
+        "medianEngagedRate": 0.308,
+        "medianAPV": 44,
+        "medianLikesPer1000": 2.3,
+        "totalComments": 21,
+        "totalShares": 1,
+        "totalSubscribersGained": 8
+      },
+      "5": {
+        "count": 22,
+        "medianViews": 874,
+        "maxViews": 1524,
+        "medianEngagedRate": 0.328,
+        "medianAPV": 53.3,
+        "medianLikesPer1000": 5.2,
+        "totalComments": 25,
+        "totalShares": 1,
+        "totalSubscribersGained": 4
+      },
+      "6": {
+        "count": 21,
+        "medianViews": 941,
+        "maxViews": 1065,
+        "medianEngagedRate": 0.365,
+        "medianAPV": 51.2,
+        "medianLikesPer1000": 3.4,
+        "totalComments": 22,
+        "totalShares": 1,
+        "totalSubscribersGained": 2
+      },
+      "7": {
+        "count": 10,
+        "medianViews": 934.5,
+        "maxViews": 1061,
+        "medianEngagedRate": 0.283,
+        "medianAPV": 56.9,
+        "medianLikesPer1000": 2.5,
+        "totalComments": 10,
+        "totalShares": 1,
+        "totalSubscribersGained": 1
+      }
+    },
+    "nextVersion": 8,
+    "changes": "職業ともしもを休止ジャンルに加え、深海・生態・昆虫の重みを3(上限)に引き上げた。",
+    "hypothesis": "重みを上げても対象ジャンルが出ていないため、抽選が機能しているかを確かめつつ重みをさらに上げ、深海・生態・昆虫を実際に複数本出して成績を比較する。再生が極端に低かった職業・もしもを休止して下位の動画を減らし、1000回前後の帯を超える題材を探す。",
+    "codeSuggestions": [
+      "重みを上げた深海・生態・昆虫・グルメが直近19本(v6・v7)で0本のため、ジャンル抽選ロジックと休止・重みの反映状況、直近の選択ログを確認する。",
+      "ジャンル別の判定は1ジャンル1本では意味がないため、深海・生態・昆虫を複数本連続で出す週を作り、ジャンル差を比較できるようにする。",
+      "再生が極端に低い動画(語源『目白押し』220回、職業176回、もしも90回など)について、公開状態・音声・動画の再生可否を投稿後に自動チェックし、異常を検出して記録する。",
+      "体験型(錯覚)の答えあり/なしは答えなし2本のみで判定できない(答えなし中央値1382回・平均視聴率64.2%、答えあり1044回・53.3%と傾向はある)。各5本たまるまで半々を維持し、たまった時点で比率を見直す。",
+      "実写写真を冒頭に使った動画(目白押し220回など)が下位に出ているため、realPhotoInHookの有無で再生・平均視聴率を比較できるようにする。"
+    ]
   }
 ]

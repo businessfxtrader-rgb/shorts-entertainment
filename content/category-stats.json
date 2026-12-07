@@ -175,10 +175,10 @@
     "avgRetentionPercentage": 55
   },
   "植物": {
-    "totalViews": 3844,
+    "totalViews": 3976,
     "videoCount": 5,
     "format": "qa",
-    "avgViews": 769,
+    "avgViews": 795,
     "avgRetentionPercentage": 70.2
   },
   "暗号": {
@@ -189,7 +189,7 @@
     "avgRetentionPercentage": 71.5
   },
   "錯覚": {
-    "totalViews": 11743,
+    "totalViews": 11744,
     "videoCount": 11,
     "format": "qa",
     "avgViews": 1068,
@@ -231,7 +231,7 @@
     "avgRetentionPercentage": 76.4
   },
   "睡眠": {
-    "totalViews": 2682,
+    "totalViews": 2684,
     "videoCount": 4,
     "format": "ranking",
     "avgViews": 671,
@@ -294,17 +294,17 @@
     "avgRetentionPercentage": 27.6
   },
   "電車": {
-    "totalViews": 748,
+    "totalViews": 908,
     "videoCount": 1,
     "format": "qa",
-    "avgViews": 748,
+    "avgViews": 908,
     "avgRetentionPercentage": null
   },
   "星座": {
-    "totalViews": 0,
+    "totalViews": 2,
     "videoCount": 1,
     "format": "qa",
-    "avgViews": 0,
+    "avgViews": 2,
     "avgRetentionPercentage": null
   },
   "競技": {
@@ -332,6 +332,13 @@
     "totalViews": 0,
     "videoCount": 1,
     "format": "ranking",
+    "avgViews": 0,
+    "avgRetentionPercentage": null
+  },
+  "迷信": {
+    "totalViews": 0,
+    "videoCount": 1,
+    "format": "reversal",
     "avgViews": 0,
     "avgRetentionPercentage": null
   }
