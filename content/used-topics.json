@@ -4594,5 +4594,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "手のひらの線、実は昔の人が名付けた？手相3選",
+    "topics": [
+      "3位 生命線:親指の付け根を囲む線で、名前は寿命ではなく活力の象徴という説",
+      "2位 頭脳線:中央を横切る線で、古代ギリシャの哲学者が観察記録を残したと伝わる",
+      "1位 感情線:小指側から伸びる線で、東西で読み方の違いがある"
+    ],
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-10T03:00:00.000Z",
+    "videoId": "B6R1gFecszo",
+    "category": "手相",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "栗田まろん",
+    "pdcaVersion": 7,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
