@@ -4640,5 +4640,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "最後まで耐えられそう？扉を選んでください Pick a door!",
+    "topics": [
+      "崩れ始めた地下図書館で、本の扉と鏡の扉から出口を選ぶ二択設定/本の扉は紙の焦げ跡と風の流れ、生存率91%という伏線/鏡の扉は内側から叩く音と割れたガラス、生存率9%という伏線"
+    ],
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-11T03:00:00.000Z",
+    "videoId": "r5IlTn3Zmhg",
+    "category": "二択扉",
+    "format": "choice",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "雀松朱司",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
