@@ -4661,5 +4661,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "チップも握手も通じない？国ごとの食事マナー",
+    "topics": [
+      "3位 インド:食事は右手だけ",
+      "2位 日本:麺をすするのは作法",
+      "1位 エチオピア:食べさせ合う習慣グルシャ"
+    ],
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-11T09:00:00.000Z",
+    "videoId": "44TRhbl-m-w",
+    "category": "文化",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "東北きりたん",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
