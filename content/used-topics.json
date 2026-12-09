@@ -4684,5 +4684,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "横線は傾いてる？見抜けたら凄いテスト",
+    "topics": [
+      "課題:白黒タイルの間の横線は傾いているか、まっすぐか",
+      "見るポイント:灰色の線と白黒タイルの境目に注目する",
+      "種明かし:タイルが灰色に変わり、横線はすべて平行と判明(カフェウォール錯視)"
+    ],
+    "date": "2026-12-09",
+    "publishedAt": "2026-12-12T03:00:00.000Z",
+    "videoId": "QlBp0mKycW0",
+    "category": "錯覚",
+    "format": "experience",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "東北きりたん",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": "cafe-wall",
+    "experienceReveal": true
   }
 ]
