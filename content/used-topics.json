@@ -4728,5 +4728,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "光速の1円玉、第2弾！地球に当てたら？",
+    "topics": [
+      "光速の99％で月に衝突",
+      "光速の99.99％で地球に衝突",
+      "光速との差1兆分の1未満で太陽に衝突"
+    ],
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-13T03:00:00.000Z",
+    "videoId": "TWDAC739tug",
+    "category": "宇宙",
+    "format": "simulation",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "中国うさぎ",
+    "pdcaVersion": 8,
+    "realPhotoInHook": true,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": "1aQDteYhzGg",
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
