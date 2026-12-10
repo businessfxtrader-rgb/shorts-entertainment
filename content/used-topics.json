@@ -4751,5 +4751,26 @@
     "sequelOf": "1aQDteYhzGg",
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "なぜ人は「見られてる」と感じるのか？",
+    "topics": [
+      "背後の視線を感じる錯覚は実験で確認された/人は他人の視線を過大に見積もる/正体はスポットライト効果と透明性の錯覚"
+    ],
+    "date": "2026-12-10",
+    "publishedAt": "2026-12-13T09:00:00.000Z",
+    "videoId": "fOqSAr2ZaGI",
+    "category": "心理学",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "東北イタコ",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
