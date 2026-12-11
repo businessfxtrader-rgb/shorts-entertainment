@@ -4772,5 +4772,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "目が合うと危険？かわいい動物の裏の顔3選",
+    "topics": [
+      "第3位 ラッコ:毛1平方センチに約10万本、手をつないで眠る一方で凶暴な一面",
+      "第2位 カバ:草食でも時速約30キロで走り、アフリカで多くの死者を出す",
+      "第1位 ハチドリ:体重数グラムでも毎秒約50〜80回羽ばたき、縄張りを守って攻撃する"
+    ],
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-14T03:00:00.000Z",
+    "videoId": "96OLdGiToJQ",
+    "category": "生態",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "雨晴はう",
+    "pdcaVersion": 8,
+    "realPhotoInHook": true,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
