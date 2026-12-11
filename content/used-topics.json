@@ -4795,5 +4795,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "信号の青はなぜ青じゃなく緑に見える？",
+    "topics": [
+      "信号の青は法令上は青で緑に近い色/昔の日本語では緑も青と呼んだ/青緑の色に統一された"
+    ],
+    "date": "2026-12-11",
+    "publishedAt": "2026-12-14T09:00:00.000Z",
+    "videoId": "cmA8TZV7DJc",
+    "category": "色彩",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "春日部つむぎ",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
