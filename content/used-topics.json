@@ -4837,5 +4837,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "足が10倍速いのに亀に追いつけない？100m先の論理",
+    "topics": [
+      "亀が10m先に進み、差はゼロにならない",
+      "差は10分の1ずつ縮む無限の段階",
+      "合計は約111.1m、約11.1秒で追いつく"
+    ],
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-15T09:00:00.000Z",
+    "videoId": "QrdNq_KDWOw",
+    "category": "パラドックス",
+    "format": "simulation",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "後鬼",
+    "pdcaVersion": 8,
+    "realPhotoInHook": true,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
