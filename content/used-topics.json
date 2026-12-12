@@ -4816,5 +4816,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "深海でイカの目が巨大化した理由とは？",
+    "topics": [
+      "深海は200mで光が消え暗闇になる/ダイオウイカの目は直径約27センチ/巨大な目はクジラの接近をいち早く察知するため"
+    ],
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-15T03:00:00.000Z",
+    "videoId": "lsmfQfYRTEs",
+    "category": "深海",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "麒ヶ島宗麟",
+    "pdcaVersion": 8,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
