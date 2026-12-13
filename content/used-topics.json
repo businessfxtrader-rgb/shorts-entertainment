@@ -4860,5 +4860,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "外国人が驚く日本の○○、なぜ座席が逆向き？",
+    "topics": [
+      "新幹線の座席は終点で全部回転する/折り返しで向きを変える手間を省く/清掃が7分で終わる仕組み"
+    ],
+    "date": "2026-12-13",
+    "publishedAt": "2026-12-16T03:00:00.000Z",
+    "videoId": "HhoruDRz4zY",
+    "category": "日本",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "後鬼",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
