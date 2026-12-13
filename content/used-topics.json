@@ -4881,5 +4881,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "キリンの舌が黒っぽいワケ、体の生態3選",
+    "topics": [
+      "3位 キリン:舌は約45センチで青黒く、日焼け防止の色という説がある",
+      "2位 ダチョウ:目の直径約5センチで脳より大きく、時速70キロで走る",
+      "1位 ウォンバット:フンが立方体で、腸の壁の弾力の違いで形づくられる"
+    ],
+    "date": "2026-12-13",
+    "publishedAt": "2026-12-16T09:00:00.000Z",
+    "videoId": "2DQLaNb9lbw",
+    "category": "動物",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "黒沢冴白",
+    "pdcaVersion": 8,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
