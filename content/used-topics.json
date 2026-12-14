@@ -4904,5 +4904,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "ハチの巣の六角形、設計したのは○○だった？",
+    "topics": [
+      "ミツバチの巣は正六角形の部屋が隙間なく並ぶ/ロウは温めると柔らかくなり円形が六角形に変わる/設計者は職人技ではなく熱とロウの物理現象"
+    ],
+    "date": "2026-12-14",
+    "publishedAt": "2026-12-17T03:00:00.000Z",
+    "videoId": "VRM6Ykf0fqo",
+    "category": "昆虫",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "雀松朱司",
+    "pdcaVersion": 8,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
