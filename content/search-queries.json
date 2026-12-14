@@ -1,49 +1,37 @@
 {
-  "periodStart": "2026-11-07",
-  "periodEnd": "2026-12-07",
+  "periodStart": "2026-11-14",
+  "periodEnd": "2026-12-14",
   "queries": [
     {
       "query": "ドアを選んでください",
-      "views": 36
+      "views": 32
+    },
+    {
+      "query": "valentina acosta giraldo",
+      "views": 17
     },
     {
       "query": "ほっと一息チャンネル",
-      "views": 30
+      "views": 15
     },
     {
       "query": "アーチェリー 美人",
-      "views": 13
+      "views": 14
     },
     {
       "query": "目白押し",
       "views": 11
     },
     {
-      "query": "からかい上手の高木さん",
-      "views": 10
-    },
-    {
       "query": "メートル",
       "views": 7
-    },
-    {
-      "query": "扉を選んでください",
-      "views": 6
     },
     {
       "query": "犬爪切り方",
       "views": 6
     },
     {
-      "query": "ちろぴの",
-      "views": 5
-    },
-    {
       "query": "村祭り",
-      "views": 5
-    },
-    {
-      "query": "進撃の巨人",
       "views": 5
     },
     {
@@ -51,7 +39,11 @@
       "views": 5
     },
     {
-      "query": "valentina acosta giraldo",
+      "query": "あかさかの箱",
+      "views": 4
+    },
+    {
+      "query": "ちろぴの",
       "views": 4
     },
     {
@@ -59,11 +51,7 @@
       "views": 4
     },
     {
-      "query": "まさかのミステリー",
-      "views": 4
-    },
-    {
-      "query": "津田 長袖をください",
+      "query": "扉を選んでください",
       "views": 4
     },
     {
@@ -71,19 +59,7 @@
       "views": 4
     },
     {
-      "query": "gs400 コール",
-      "views": 3
-    },
-    {
-      "query": "トロイの木馬",
-      "views": 3
-    },
-    {
-      "query": "ドズル社",
-      "views": 3
-    },
-    {
-      "query": "ワンタイムパッド",
+      "query": "ドアを選んで",
       "views": 3
     },
     {
@@ -91,17 +67,41 @@
       "views": 3
     },
     {
-      "query": "幽遊白書最終回",
-      "views": 3
-    },
-    {
       "query": "手話通訳者全国統一試験 場面通訳",
       "views": 3
     },
     {
-      "query": "笑ってはいけない",
+      "query": "羊 毛刈り",
       "views": 3
+    },
+    {
+      "query": "dejavu",
+      "views": 2
+    },
+    {
+      "query": "meme",
+      "views": 2
+    },
+    {
+      "query": "うんこ",
+      "views": 2
+    },
+    {
+      "query": "こぎつねこんこん",
+      "views": 2
+    },
+    {
+      "query": "さくら",
+      "views": 2
+    },
+    {
+      "query": "ぴこみんず",
+      "views": 2
+    },
+    {
+      "query": "ぽっぴんず",
+      "views": 2
     }
   ],
-  "updatedAt": "2026-12-07T06:44:54.834Z"
+  "updatedAt": "2026-12-14T12:54:06.274Z"
 }

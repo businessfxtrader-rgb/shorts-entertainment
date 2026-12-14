@@ -7,66 +7,66 @@
     "avgRetentionPercentage": 71.5
   },
   "文化": {
-    "totalViews": 7067,
+    "totalViews": 8192,
     "videoCount": 10,
     "format": "ranking",
-    "avgViews": 707,
-    "avgRetentionPercentage": 55.8
+    "avgViews": 819,
+    "avgRetentionPercentage": 55.7
   },
   "語源": {
     "totalViews": 5767,
     "videoCount": 11,
     "format": "ranking",
     "avgViews": 524,
-    "avgRetentionPercentage": 50.4
+    "avgRetentionPercentage": 51.7
   },
   "歴史": {
-    "totalViews": 6221,
+    "totalViews": 6222,
     "videoCount": 11,
     "format": "simulation",
     "avgViews": 566,
-    "avgRetentionPercentage": 52
+    "avgRetentionPercentage": 54.6
   },
   "ショートストーリー": {
-    "totalViews": 4516,
+    "totalViews": 4521,
     "videoCount": 10,
     "format": "simulation",
     "avgViews": 452,
-    "avgRetentionPercentage": 46.1
+    "avgRetentionPercentage": 46
   },
   "都市伝説": {
     "totalViews": 5538,
     "videoCount": 9,
     "format": "ranking",
     "avgViews": 615,
-    "avgRetentionPercentage": 42.8
+    "avgRetentionPercentage": 42
   },
   "ライフハック": {
-    "totalViews": 7495,
+    "totalViews": 8564,
     "videoCount": 10,
     "format": "ranking",
-    "avgViews": 750,
+    "avgViews": 856,
     "avgRetentionPercentage": 51.8
   },
   "心理学": {
-    "totalViews": 4737,
+    "totalViews": 5587,
     "videoCount": 10,
     "format": "ranking",
-    "avgViews": 474,
+    "avgViews": 559,
     "avgRetentionPercentage": 34.9
   },
   "建築": {
-    "totalViews": 3599,
+    "totalViews": 3601,
     "videoCount": 7,
     "format": "qa",
     "avgViews": 514,
     "avgRetentionPercentage": 49.5
   },
   "人体": {
-    "totalViews": 11680,
+    "totalViews": 11684,
     "videoCount": 13,
     "format": "ranking",
-    "avgViews": 898,
+    "avgViews": 899,
     "avgRetentionPercentage": 59.2
   },
   "誕生秘話": {
@@ -77,11 +77,11 @@
     "avgRetentionPercentage": 67.7
   },
   "宇宙": {
-    "totalViews": 6655,
+    "totalViews": 7741,
     "videoCount": 9,
     "format": "simulation",
-    "avgViews": 739,
-    "avgRetentionPercentage": 69.3
+    "avgViews": 860,
+    "avgRetentionPercentage": 65.1
   },
   "怖い話": {
     "totalViews": 3221,
@@ -92,45 +92,45 @@
   },
   "動物": {
     "totalViews": 5640,
-    "videoCount": 7,
+    "videoCount": 8,
     "format": "ranking",
-    "avgViews": 806,
+    "avgViews": 705,
     "avgRetentionPercentage": 37.4
   },
   "日本": {
-    "totalViews": 8891,
-    "videoCount": 9,
+    "totalViews": 8897,
+    "videoCount": 10,
     "format": "qa",
-    "avgViews": 988,
+    "avgViews": 890,
     "avgRetentionPercentage": 81.3
   },
   "生態": {
-    "totalViews": 5247,
-    "videoCount": 7,
+    "totalViews": 5420,
+    "videoCount": 8,
     "format": "qa",
-    "avgViews": 750,
+    "avgViews": 678,
     "avgRetentionPercentage": 57.1
   },
   "グルメ": {
-    "totalViews": 4025,
-    "videoCount": 7,
+    "totalViews": 4026,
+    "videoCount": 8,
     "format": "qa",
-    "avgViews": 575,
+    "avgViews": 503,
     "avgRetentionPercentage": 31.7
   },
   "深海": {
     "totalViews": 6651,
-    "videoCount": 8,
+    "videoCount": 9,
     "format": "qa",
-    "avgViews": 831,
+    "avgViews": 739,
     "avgRetentionPercentage": 74.4
   },
   "二択扉": {
-    "totalViews": 5628,
+    "totalViews": 5838,
     "videoCount": 7,
     "format": "choice",
-    "avgViews": 804,
-    "avgRetentionPercentage": 63.5
+    "avgViews": 834,
+    "avgRetentionPercentage": 63.4
   },
   "テック速報": {
     "totalViews": 1078,
@@ -140,7 +140,7 @@
     "avgRetentionPercentage": 69.6
   },
   "神話": {
-    "totalViews": 5026,
+    "totalViews": 5027,
     "videoCount": 6,
     "format": "ranking",
     "avgViews": 838,
@@ -151,7 +151,7 @@
     "videoCount": 4,
     "format": "qa",
     "avgViews": 780,
-    "avgRetentionPercentage": 123.3
+    "avgRetentionPercentage": 64
   },
   "地理": {
     "totalViews": 2272,
@@ -172,28 +172,28 @@
     "videoCount": 5,
     "format": "ranking",
     "avgViews": 784,
-    "avgRetentionPercentage": 55
+    "avgRetentionPercentage": 54.9
   },
   "植物": {
-    "totalViews": 3974,
+    "totalViews": 3975,
     "videoCount": 5,
     "format": "qa",
     "avgViews": 795,
     "avgRetentionPercentage": 66.9
   },
   "暗号": {
-    "totalViews": 3501,
+    "totalViews": 3503,
     "videoCount": 5,
     "format": "qa",
-    "avgViews": 700,
+    "avgViews": 701,
     "avgRetentionPercentage": 80.3
   },
   "錯覚": {
-    "totalViews": 11747,
+    "totalViews": 12773,
     "videoCount": 12,
     "format": "qa",
-    "avgViews": 979,
-    "avgRetentionPercentage": 53.9
+    "avgViews": 1064,
+    "avgRetentionPercentage": 54.2
   },
   "未解決問題": {
     "totalViews": 3,
@@ -204,9 +204,9 @@
   },
   "昆虫": {
     "totalViews": 3502,
-    "videoCount": 4,
+    "videoCount": 5,
     "format": "qa",
-    "avgViews": 876,
+    "avgViews": 700,
     "avgRetentionPercentage": 49.8
   },
   "遺跡": {
@@ -217,21 +217,21 @@
     "avgRetentionPercentage": 53.3
   },
   "パラドックス": {
-    "totalViews": 3416,
-    "videoCount": 4,
+    "totalViews": 3417,
+    "videoCount": 5,
     "format": "qa",
-    "avgViews": 854,
+    "avgViews": 683,
     "avgRetentionPercentage": 38.4
   },
   "数字": {
-    "totalViews": 2762,
+    "totalViews": 2763,
     "videoCount": 4,
     "format": "qa",
     "avgViews": 691,
-    "avgRetentionPercentage": 76.4
+    "avgRetentionPercentage": 88
   },
   "睡眠": {
-    "totalViews": 2684,
+    "totalViews": 2685,
     "videoCount": 4,
     "format": "ranking",
     "avgViews": 671,
@@ -259,31 +259,31 @@
     "avgRetentionPercentage": 51.9
   },
   "色彩": {
-    "totalViews": 1531,
-    "videoCount": 2,
+    "totalViews": 2157,
+    "videoCount": 3,
     "format": "qa",
-    "avgViews": 766,
+    "avgViews": 719,
     "avgRetentionPercentage": 38.9
   },
   "乗り物": {
-    "totalViews": 1821,
+    "totalViews": 1823,
     "videoCount": 2,
     "format": "ranking",
-    "avgViews": 911,
+    "avgViews": 912,
     "avgRetentionPercentage": 101.1
   },
   "祭り": {
-    "totalViews": 1910,
+    "totalViews": 1914,
     "videoCount": 2,
     "format": "qa",
-    "avgViews": 955,
+    "avgViews": 957,
     "avgRetentionPercentage": 37.3
   },
   "防災": {
-    "totalViews": 989,
+    "totalViews": 991,
     "videoCount": 1,
     "format": "qa",
-    "avgViews": 989,
+    "avgViews": 991,
     "avgRetentionPercentage": null
   },
   "職業": {
@@ -294,52 +294,52 @@
     "avgRetentionPercentage": 27.6
   },
   "電車": {
-    "totalViews": 1120,
+    "totalViews": 1129,
     "videoCount": 1,
     "format": "qa",
-    "avgViews": 1120,
+    "avgViews": 1129,
     "avgRetentionPercentage": null
   },
   "星座": {
-    "totalViews": 567,
+    "totalViews": 566,
     "videoCount": 1,
     "format": "qa",
-    "avgViews": 567,
-    "avgRetentionPercentage": 249.2
+    "avgViews": 566,
+    "avgRetentionPercentage": 204.9
   },
   "競技": {
-    "totalViews": 824,
+    "totalViews": 823,
     "videoCount": 1,
     "format": "ranking",
-    "avgViews": 824,
-    "avgRetentionPercentage": null
+    "avgViews": 823,
+    "avgRetentionPercentage": 58.5
   },
   "落語": {
-    "totalViews": 309,
+    "totalViews": 310,
     "videoCount": 1,
     "format": "ranking",
-    "avgViews": 309,
+    "avgViews": 310,
     "avgRetentionPercentage": null
   },
   "盆栽": {
-    "totalViews": 144,
+    "totalViews": 202,
     "videoCount": 1,
     "format": "qa",
-    "avgViews": 144,
-    "avgRetentionPercentage": null
+    "avgViews": 202,
+    "avgRetentionPercentage": 37.6
   },
   "手相": {
-    "totalViews": 880,
+    "totalViews": 1028,
     "videoCount": 1,
     "format": "ranking",
-    "avgViews": 880,
-    "avgRetentionPercentage": null
+    "avgViews": 1028,
+    "avgRetentionPercentage": 49.9
   },
   "迷信": {
-    "totalViews": 809,
+    "totalViews": 1117,
     "videoCount": 1,
     "format": "reversal",
-    "avgViews": 809,
-    "avgRetentionPercentage": null
+    "avgViews": 1117,
+    "avgRetentionPercentage": 34.1
   }
 }
