@@ -42,10 +42,10 @@
     "avgRetentionPercentage": 42
   },
   "ライフハック": {
-    "totalViews": 8564,
+    "totalViews": 8566,
     "videoCount": 10,
     "format": "ranking",
-    "avgViews": 856,
+    "avgViews": 857,
     "avgRetentionPercentage": 51.8
   },
   "心理学": {
@@ -105,10 +105,10 @@
     "avgRetentionPercentage": 81.3
   },
   "生態": {
-    "totalViews": 5420,
+    "totalViews": 5432,
     "videoCount": 8,
     "format": "qa",
-    "avgViews": 678,
+    "avgViews": 679,
     "avgRetentionPercentage": 57.1
   },
   "グルメ": {
@@ -259,10 +259,10 @@
     "avgRetentionPercentage": 51.9
   },
   "色彩": {
-    "totalViews": 2157,
+    "totalViews": 2308,
     "videoCount": 3,
     "format": "qa",
-    "avgViews": 719,
+    "avgViews": 769,
     "avgRetentionPercentage": 38.9
   },
   "乗り物": {
@@ -315,10 +315,10 @@
     "avgRetentionPercentage": 58.5
   },
   "落語": {
-    "totalViews": 310,
+    "totalViews": 311,
     "videoCount": 1,
     "format": "ranking",
-    "avgViews": 310,
+    "avgViews": 311,
     "avgRetentionPercentage": null
   },
   "盆栽": {
@@ -329,17 +329,17 @@
     "avgRetentionPercentage": 37.6
   },
   "手相": {
-    "totalViews": 1028,
+    "totalViews": 1029,
     "videoCount": 1,
     "format": "ranking",
-    "avgViews": 1028,
+    "avgViews": 1029,
     "avgRetentionPercentage": 49.9
   },
   "迷信": {
-    "totalViews": 1117,
+    "totalViews": 1118,
     "videoCount": 1,
     "format": "reversal",
-    "avgViews": 1117,
+    "avgViews": 1118,
     "avgRetentionPercentage": 34.1
   }
 }
