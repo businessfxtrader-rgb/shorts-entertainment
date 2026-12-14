@@ -4925,5 +4925,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "コーヒー豆は豆じゃない？実は○○の種",
+    "topics": [
+      "コーヒーノキは白い花のあと赤い実をつける/実の中には平らな面を向かい合わせにした種が2粒入っている/コーヒー豆の正体は果実の種で、豆は形が似ているための呼び名"
+    ],
+    "date": "2026-12-14",
+    "publishedAt": "2026-12-17T09:00:00.000Z",
+    "videoId": "nse7ncadPW8",
+    "category": "グルメ",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "栗田まろん",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
