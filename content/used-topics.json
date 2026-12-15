@@ -4946,5 +4946,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "「休」の人と木、なぜその組み合わせ？",
+    "topics": [
+      "「休」は人が木に寄りかかる姿の会意文字/「体」は人と本ではなく人と本の形で、似た字「体」の旧字は「體」/「林」「森」と並ぶ木の漢字の仕組み"
+    ],
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-18T03:00:00.000Z",
+    "videoId": "ilqzo07_xpw",
+    "category": "漢字",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "猫使アル",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
