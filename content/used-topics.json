@@ -4967,5 +4967,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "同じ音なのに聞こえ方が変わる脳のクセ",
+    "topics": [
+      "音が欠けても脳が勝手に補って聞こえる/文字を見ただけで同じ音が別の言葉に聞こえる/正体は脳の予測による聞こえの補正"
+    ],
+    "date": "2026-12-15",
+    "publishedAt": "2026-12-18T09:00:00.000Z",
+    "videoId": "WeHSw_BLZZA",
+    "category": "錯聴",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "雨晴はう",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
