@@ -5009,5 +5009,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "舌がもつれる日本語、仕組みを解剖する3選",
+    "topics": [
+      "3位 生麦生米生卵:ナ行ではなく「ma・gu」の唇と舌の切り替え連続",
+      "2位 隣の客はよく柿食う客だ:カ行が連続し舌の奥の動きが詰まる",
+      "1位 bus guide ではなく東京特許許可局:キョが4回続き舌が止まる"
+    ],
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-19T09:00:00.000Z",
+    "videoId": "uAvzBWT3WHo",
+    "category": "早口",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "青山龍星",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
