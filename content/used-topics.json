@@ -4988,5 +4988,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "船のスピードが「結び目」と呼ばれる理由は？",
+    "topics": [
+      "昔の船乗りは結び目付きの縄を海へ流して速さを測った/28秒の砂時計の間に滑り出た結び目の数がそのまま速さになった/1ノットは1時間に1海里で、1海里は地球の緯度1分の長さ1852メートル"
+    ],
+    "date": "2026-12-16",
+    "publishedAt": "2026-12-19T03:00:00.000Z",
+    "videoId": "86oRV19q0iY",
+    "category": "単位",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "WhiteCUL",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
