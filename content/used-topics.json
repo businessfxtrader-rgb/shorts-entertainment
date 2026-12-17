@@ -5055,5 +5055,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "砂漠に消えた都ペトラ、なぜ忘れられた？",
+    "topics": [
+      "ペトラは崖を彫った砂漠の都/水を操る高度な水道技術/交易路の変化と地震で衰退し忘れられた"
+    ],
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-20T09:00:00.000Z",
+    "videoId": "5aMppmVwq34",
+    "category": "遺跡",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "ナースロボ＿タイプＴ",
+    "pdcaVersion": 8,
+    "realPhotoInHook": true,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
