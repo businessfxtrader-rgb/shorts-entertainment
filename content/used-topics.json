@@ -5032,5 +5032,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "標準語と意味がズレる方言3選",
+    "topics": [
+      "3位 いずい:北海道や東北で、ごろごろする不快な違和感",
+      "2位 なげる:北海道や東北では投げるではなく捨てる",
+      "1位 なおす:関西や西日本では直すではなく片付ける"
+    ],
+    "date": "2026-12-17",
+    "publishedAt": "2026-12-20T03:00:00.000Z",
+    "videoId": "zsbHEDCfB0o",
+    "category": "方言",
+    "format": "ranking",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "WhiteCUL",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
