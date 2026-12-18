@@ -5097,5 +5097,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "もし人体が気圧ゼロの宇宙に放り出されたら？",
+    "topics": [
+      "最初の15秒で意識を失う",
+      "体液は沸騰せず体は膨らむ",
+      "1〜2分で循環が止まり蘇生の限界へ"
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-21T09:00:00.000Z",
+    "videoId": "LyK2ccDORuE",
+    "category": "人体",
+    "format": "simulation",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "玄野武宏",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
