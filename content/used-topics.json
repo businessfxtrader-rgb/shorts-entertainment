@@ -5076,5 +5076,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "電車の車輪はなぜカーブで脱線しないのか？",
+    "topics": [
+      "車輪は円筒ではなく円錐形/カーブで内側と外側の走る円周が変わる/左右の差が自動でカーブを曲がる力になる"
+    ],
+    "date": "2026-12-18",
+    "publishedAt": "2026-12-21T03:00:00.000Z",
+    "videoId": "r6NXoTU2Y_s",
+    "category": "乗り物",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "雨晴はう",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
