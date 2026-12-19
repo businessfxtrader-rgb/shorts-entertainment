@@ -5141,5 +5141,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "ヘルメスの杖は、なぜ蛇が絡みついているのか？",
+    "topics": [
+      "ヘルメスの杖は2匹の蛇が絡む翼つきの杖/医療のシンボルは蛇1匹のアスクレピオスの杖/米軍の衛生部隊が取り違えて採用した説"
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-22T09:00:00.000Z",
+    "videoId": "yc4Prq556AM",
+    "category": "神話",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "東北イタコ",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
