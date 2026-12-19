@@ -5120,5 +5120,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "砂浜の砂と夜空の星、数が多いのはどっち？",
+    "topics": [
+      "地球の砂粒は約750京粒で数えるのに約2400億年/宇宙の年齢の約17倍の時間が必要/観測できる宇宙の星は約1垓個以上で砂粒の1000倍以上"
+    ],
+    "date": "2026-12-19",
+    "publishedAt": "2026-12-22T03:00:00.000Z",
+    "videoId": "9THGouKL94s",
+    "category": "数字",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "Voidoll",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
