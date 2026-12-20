@@ -5162,5 +5162,49 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "冷たい返事の「ほろろ」って何？語源3選",
+    "topics": [
+      "3位 けんもほろろ:キジの鳴き声と羽音が由来",
+      "2位 らちが明かない:馬場を囲む柵が由来",
+      "1位 つっけんどん:仏教語の慳貪と突くが由来"
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-23T03:00:00.000Z",
+    "videoId": "zsUr__9l53Y",
+    "category": "語源",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "中部つるぎ",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
+  },
+  {
+    "title": "自分の声が録音だと低く聞こえない理由は？",
+    "topics": [
+      "ワイングラスを声で割れる共鳴の仕組み/音の速さは空気中で秒速約340メートル、水中では約1500メートル/真空では音が伝わらない、でも物体は音で壊れる"
+    ],
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-23T09:00:00.000Z",
+    "videoId": "d7ZS8GWs1_c",
+    "category": "音",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "白上虎太郎",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
