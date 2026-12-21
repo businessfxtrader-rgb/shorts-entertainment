@@ -5206,5 +5206,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "停電の冷蔵庫、開けない方がいい理由は？",
+    "topics": [
+      "ローリングストックは食べて補充する循環/断水に備えて水は1人1日3リットル/備蓄は最低3日分、推奨は1週間分"
+    ],
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-24T03:00:00.000Z",
+    "videoId": "AI5YHUHHQIc",
+    "category": "防災",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "ずんだもん",
+    "pdcaVersion": 8,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
