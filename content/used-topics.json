@@ -5227,5 +5227,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "新幹線の次は？外国人が驚く日本の自販機",
+    "topics": [
+      "自販機は約400万台で屋外でも壊されにくい/災害時に無料で飲み物を出せる/硬貨を毎回選別する小さな検査機を積んでいる"
+    ],
+    "date": "2026-12-21",
+    "publishedAt": "2026-12-24T09:00:00.000Z",
+    "videoId": "TRbELMAdOfI",
+    "category": "日本",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "Voidoll",
+    "pdcaVersion": 9,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": "HhoruDRz4zY",
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
