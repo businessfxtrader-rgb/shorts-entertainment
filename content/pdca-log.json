@@ -502,5 +502,123 @@
       "体験型(錯覚)の答えあり/なしは答えなし2本のみで判定できない(答えなし中央値1382回・平均視聴率64.2%、答えあり1044回・53.3%と傾向はある)。各5本たまるまで半々を維持し、たまった時点で比率を見直す。",
       "実写写真を冒頭に使った動画(目白押し220回など)が下位に出ているため、realPhotoInHookの有無で再生・平均視聴率を比較できるようにする。"
     ]
+  },
+  {
+    "type": "review",
+    "at": "2026-12-21T07:38:29.099Z",
+    "judgedVersion": 8,
+    "judgement": "明確な差なし",
+    "analysis": "v8は15本で再生中央値995回(v7は937.5回、v1は953回)とわずかに高く、最高も1219回で直近30日の最高を更新したが、従来の約1000回の帯を大きくは超えていない。エンゲージ率は0.385(v7は0.322)、平均視聴率は54.9%(v7は57.1%)で、冒頭で止まる割合は改善した可能性があるが、視聴維持は横ばい。高評価は1000再生あたり1.3と低下している。深海・生態・昆虫は15本中各1本のみ出たが成績は深海1095回、昆虫633回、生態184回とばらつき、ジャンル差は判定できない。本数が少なく、変更も休止追加と重み変更の2点同時のため、効果は切り分けられない。",
+    "metrics": {
+      "0": {
+        "count": 118,
+        "medianViews": 871,
+        "maxViews": 1446,
+        "medianEngagedRate": 0.257,
+        "medianAPV": 48.4,
+        "medianLikesPer1000": 3.5,
+        "totalComments": 615,
+        "totalShares": 6,
+        "totalSubscribersGained": 19
+      },
+      "1": {
+        "count": 29,
+        "medianViews": 953,
+        "maxViews": 1122,
+        "medianEngagedRate": 0.311,
+        "medianAPV": 64.4,
+        "medianLikesPer1000": 3.1,
+        "totalComments": 33,
+        "totalShares": 1,
+        "totalSubscribersGained": 10
+      },
+      "2": {
+        "count": 1,
+        "medianViews": 341,
+        "maxViews": 341,
+        "medianEngagedRate": null,
+        "medianAPV": null,
+        "medianLikesPer1000": 5.9,
+        "totalComments": 1,
+        "totalShares": 0,
+        "totalSubscribersGained": 0
+      },
+      "3": {
+        "count": 27,
+        "medianViews": 956,
+        "maxViews": 1180,
+        "medianEngagedRate": 0.287,
+        "medianAPV": 52.2,
+        "medianLikesPer1000": 3.5,
+        "totalComments": 33,
+        "totalShares": 0,
+        "totalSubscribersGained": 3
+      },
+      "4": {
+        "count": 20,
+        "medianViews": 701.5,
+        "maxViews": 1585,
+        "medianEngagedRate": 0.308,
+        "medianAPV": 44,
+        "medianLikesPer1000": 2.3,
+        "totalComments": 21,
+        "totalShares": 1,
+        "totalSubscribersGained": 8
+      },
+      "5": {
+        "count": 22,
+        "medianViews": 874.5,
+        "maxViews": 1525,
+        "medianEngagedRate": 0.321,
+        "medianAPV": 63.5,
+        "medianLikesPer1000": 5.2,
+        "totalComments": 25,
+        "totalShares": 1,
+        "totalSubscribersGained": 4
+      },
+      "6": {
+        "count": 21,
+        "medianViews": 941,
+        "maxViews": 1066,
+        "medianEngagedRate": 0.359,
+        "medianAPV": 49.4,
+        "medianLikesPer1000": 3.4,
+        "totalComments": 22,
+        "totalShares": 1,
+        "totalSubscribersGained": 1
+      },
+      "7": {
+        "count": 22,
+        "medianViews": 937.5,
+        "maxViews": 1129,
+        "medianEngagedRate": 0.322,
+        "medianAPV": 57.1,
+        "medianLikesPer1000": 2,
+        "totalComments": 23,
+        "totalShares": 2,
+        "totalSubscribersGained": 5
+      },
+      "8": {
+        "count": 15,
+        "medianViews": 995,
+        "maxViews": 1219,
+        "medianEngagedRate": 0.385,
+        "medianAPV": 54.9,
+        "medianLikesPer1000": 1.3,
+        "totalComments": 17,
+        "totalShares": 0,
+        "totalSubscribersGained": 3
+      }
+    },
+    "nextVersion": 9,
+    "changes": "生態の重みを3から1.5に下げ、冒頭の問い・結末の追加指示のうち1つを、実際に見える具体的な題材(動物の仕組み・理由)を選ぶ指示に差し替えた。",
+    "hypothesis": "抽選が機能し始めたため重みは維持して深海・生態・昆虫の本数を増やす。生態は184回と極端に低かったため重みを下げ、題材を絞って(危険性ランキング型ではなく仕組みの解説型)出し分けると、深海のような1000回超の帯に近づく。",
+    "codeSuggestions": [
+      "深海・生態・昆虫を同じ週に3本以上連続で出す枠を設け、ジャンル差を比較できるようにする(v8でも各1本のみで判定不能)。",
+      "再生が極端に低い動画(二択扉213回、生態184回)について、公開状態・音声・サムネイルを投稿後に自動チェックし、異常を記録する。",
+      "エンゲージ率・平均視聴率が欠損(null)の動画が上位にも多いため、集計の取得タイミングを見直し、3日経過後に再取得する。",
+      "体験型(錯覚)の答えなしは2本で中央値1382.5回・平均視聴率65.2%、答えありは8本で1040回・57.2%と答えなしが優勢。答えなしが各5本たまるまで半々を維持し、たまった時点で答えなしの比率引き上げを検討する。",
+      "realPhotoInHookの有無で再生・平均視聴率を比較できるようにする(下位にも上位にも実写冒頭が混在)。"
+    ]
   }
 ]

@@ -119,7 +119,7 @@
     "avgRetentionPercentage": 31.7
   },
   "深海": {
-    "totalViews": 7745,
+    "totalViews": 7746,
     "videoCount": 9,
     "format": "qa",
     "avgViews": 861,
@@ -266,10 +266,10 @@
     "avgRetentionPercentage": 39.4
   },
   "乗り物": {
-    "totalViews": 1843,
+    "totalViews": 2377,
     "videoCount": 3,
     "format": "ranking",
-    "avgViews": 614,
+    "avgViews": 792,
     "avgRetentionPercentage": 100.5
   },
   "祭り": {
