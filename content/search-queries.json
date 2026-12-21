@@ -1,22 +1,22 @@
 {
-  "periodStart": "2026-11-14",
-  "periodEnd": "2026-12-14",
+  "periodStart": "2026-11-21",
+  "periodEnd": "2026-12-21",
   "queries": [
     {
       "query": "ドアを選んでください",
-      "views": 32
+      "views": 24
     },
     {
       "query": "valentina acosta giraldo",
-      "views": 17
+      "views": 23
     },
     {
       "query": "ほっと一息チャンネル",
-      "views": 15
+      "views": 17
     },
     {
       "query": "アーチェリー 美人",
-      "views": 14
+      "views": 16
     },
     {
       "query": "目白押し",
@@ -27,31 +27,23 @@
       "views": 7
     },
     {
-      "query": "犬爪切り方",
-      "views": 6
-    },
-    {
       "query": "村祭り",
       "views": 5
     },
     {
-      "query": "雨と君と",
-      "views": 5
-    },
-    {
-      "query": "あかさかの箱",
+      "query": "tawon",
       "views": 4
     },
     {
-      "query": "ちろぴの",
+      "query": "まさかのミステリー",
       "views": 4
     },
     {
-      "query": "ともき",
+      "query": "ゆで卵の作り方",
       "views": 4
     },
     {
-      "query": "扉を選んでください",
+      "query": "コロンビア 美女",
       "views": 4
     },
     {
@@ -59,11 +51,19 @@
       "views": 4
     },
     {
-      "query": "ドアを選んで",
+      "query": "hik",
       "views": 3
     },
     {
-      "query": "中井亜美",
+      "query": "いちばんすきな花",
+      "views": 3
+    },
+    {
+      "query": "ともき",
+      "views": 3
+    },
+    {
+      "query": "カラフルピーチ",
       "views": 3
     },
     {
@@ -75,6 +75,10 @@
       "views": 3
     },
     {
+      "query": "d1",
+      "views": 2
+    },
+    {
       "query": "dejavu",
       "views": 2
     },
@@ -83,11 +87,11 @@
       "views": 2
     },
     {
-      "query": "うんこ",
+      "query": "あいりっっと",
       "views": 2
     },
     {
-      "query": "こぎつねこんこん",
+      "query": "あかさかの箱",
       "views": 2
     },
     {
@@ -95,13 +99,9 @@
       "views": 2
     },
     {
-      "query": "ぴこみんず",
-      "views": 2
-    },
-    {
-      "query": "ぽっぴんず",
+      "query": "にやんこ大戦争",
       "views": 2
     }
   ],
-  "updatedAt": "2026-12-14T12:54:06.274Z"
+  "updatedAt": "2026-12-21T04:27:54.200Z"
 }
