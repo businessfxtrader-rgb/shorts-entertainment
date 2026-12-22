@@ -5248,5 +5248,26 @@
     "sequelOf": "HhoruDRz4zY",
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "【第2弾】自動ドアなのに人力？日本の車の扉",
+    "topics": [
+      "1964年の東京五輪の頃に広まった扉/多くの車には扉を開けるモーターがない/正体は運転手がレバーで開ける人力の自動ドア"
+    ],
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-25T03:00:00.000Z",
+    "videoId": "T4Oy6xlLyOw",
+    "category": "日本",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "後鬼",
+    "pdcaVersion": 9,
+    "realPhotoInHook": true,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": "HhoruDRz4zY",
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
