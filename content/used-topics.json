@@ -5269,5 +5269,26 @@
     "sequelOf": "HhoruDRz4zY",
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "カッターの刃はなぜ折れる？日本生まれの工夫",
+    "topics": [
+      "紙を大量に切る現場でカミソリの刃がすぐ鈍った/靴職人がガラスを割って新しい角を使っていた/板チョコの溝もヒントに折る刃式カッターが誕生"
+    ],
+    "date": "2026-12-22",
+    "publishedAt": "2026-12-25T09:00:00.000Z",
+    "videoId": "VtFCSnVzy8M",
+    "category": "誕生秘話",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "ずんだもん",
+    "pdcaVersion": 9,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
