@@ -5311,5 +5311,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "【怖い話】押し入れの「もういいよ」は誰？",
+    "topics": [
+      "押し入れから返事がするも妹はいない/本物の妹は3時間前から外出していた/鬼が交代し、何かが探しに来る"
+    ],
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-26T09:00:00.000Z",
+    "videoId": "sWWUGOEOSvE",
+    "category": "怪談",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "もち子さん",
+    "pdcaVersion": 9,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
