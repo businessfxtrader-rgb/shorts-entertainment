@@ -5290,5 +5290,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "【首15m】恐竜の首が折れないのはなぜ？",
+    "topics": [
+      "マメンチサウルス類の首は約15mでキリンの7倍以上/首の骨は18個ほどで頭は小さく葉を丸のみ/首の骨は体積の約7割が空気で軽くて丈夫"
+    ],
+    "date": "2026-12-23",
+    "publishedAt": "2026-12-26T03:00:00.000Z",
+    "videoId": "JGOyiD4bqtc",
+    "category": "恐竜",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "中国うさぎ",
+    "pdcaVersion": 9,
+    "realPhotoInHook": true,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
