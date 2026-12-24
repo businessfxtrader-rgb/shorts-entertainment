@@ -5332,5 +5332,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "電車の居場所を知らせる○○とは？鉄道3選 第2弾",
+    "topics": [
+      "ホームの内方線は内側を足裏で伝える目印／架線はパンタグラフの摩耗を分散するジグザグ張り／レールの電気を車軸がショートさせて列車を検知する軌道回路"
+    ],
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-27T03:00:00.000Z",
+    "videoId": "DJ0Bp-iDnuI",
+    "category": "電車",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "ずんだもん",
+    "pdcaVersion": 9,
+    "realPhotoInHook": false,
+    "visualTheme": 3,
+    "hasScreenTitle": true,
+    "sequelOf": "lvnpSV8o1aE",
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
