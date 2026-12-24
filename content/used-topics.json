@@ -5353,5 +5353,28 @@
     "sequelOf": "lvnpSV8o1aE",
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "暗号なのに豚小屋？名前の由来3選",
+    "topics": [
+      "3位：ピッグペン（豚小屋）暗号は格子と点が名前の由来",
+      "2位：アトバシュ暗号の名前はヘブライ文字の並び順から",
+      "1位：暗号を意味するサイファーの語源はゼロ"
+    ],
+    "date": "2026-12-24",
+    "publishedAt": "2026-12-27T09:00:00.000Z",
+    "videoId": "iq9WYL5VTas",
+    "category": "暗号",
+    "format": "ranking",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "九州そら",
+    "pdcaVersion": 9,
+    "realPhotoInHook": false,
+    "visualTheme": 2,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
