@@ -5397,5 +5397,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "【実は逆】虫を待たない食虫植物？植物3選",
+    "topics": [
+      "イチジクは実のような袋の内側で花が咲く",
+      "ザゼンソウは自ら発熱して雪を溶かす",
+      "ウツボカズラの一種はツパイのフンを栄養にする"
+    ],
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-28T09:00:00.000Z",
+    "videoId": "CteRlji_PAo",
+    "category": "植物",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "Voidoll",
+    "pdcaVersion": 9,
+    "realPhotoInHook": false,
+    "visualTheme": 1,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
