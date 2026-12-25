@@ -5376,5 +5376,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "左に回る時計がある？針の向きの謎",
+    "topics": [
+      "フィレンツェ大聖堂の左回り24時間時計/機械式時計より前に使われた日時計/右回りは北半球の日時計の影の動きが由来"
+    ],
+    "date": "2026-12-25",
+    "publishedAt": "2026-12-28T03:00:00.000Z",
+    "videoId": "jNaRLcqaMXk",
+    "category": "歴史",
+    "format": "qa",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "東北きりたん",
+    "pdcaVersion": 9,
+    "realPhotoInHook": false,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
