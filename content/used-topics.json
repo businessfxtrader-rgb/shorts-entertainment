@@ -5443,5 +5443,26 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "駅のベンチはなぜ横向き？工夫3選 第3弾",
+    "topics": [
+      "ホーム下の待避スペース/線路と反対へ下がる床の傾き/酔客の転落を防ぐ直角向きのベンチ"
+    ],
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-29T09:00:00.000Z",
+    "videoId": "PNH5LTrDTiw",
+    "category": "電車",
+    "format": "qa",
+    "usedRealPhoto": false,
+    "usedCompetitorInsight": true,
+    "voice": "Voidoll",
+    "pdcaVersion": 9,
+    "realPhotoInHook": false,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": "lvnpSV8o1aE",
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
