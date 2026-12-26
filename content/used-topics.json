@@ -5420,5 +5420,28 @@
     "sequelOf": null,
     "experienceType": null,
     "experienceReveal": null
+  },
+  {
+    "title": "夕方にコーヒーを飲んだ夜…眠りの誤解3選",
+    "topics": [
+      "就寝1〜2時間前の入浴で寝つきが早まる",
+      "寝酒は睡眠の後半を浅くする",
+      "寝る6時間前のカフェインでも睡眠が1時間以上減る"
+    ],
+    "date": "2026-12-26",
+    "publishedAt": "2026-12-29T03:00:00.000Z",
+    "videoId": "JFrPI0oD5Q8",
+    "category": "睡眠",
+    "format": "ranking",
+    "usedRealPhoto": true,
+    "usedCompetitorInsight": true,
+    "voice": "九州そら",
+    "pdcaVersion": 9,
+    "realPhotoInHook": true,
+    "visualTheme": 0,
+    "hasScreenTitle": true,
+    "sequelOf": null,
+    "experienceType": null,
+    "experienceReveal": null
   }
 ]
