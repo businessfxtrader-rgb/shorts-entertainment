@@ -1,41 +1,25 @@
 {
-  "periodStart": "2026-11-21",
-  "periodEnd": "2026-12-21",
+  "periodStart": "2026-11-28",
+  "periodEnd": "2026-12-28",
   "queries": [
     {
-      "query": "ドアを選んでください",
-      "views": 24
-    },
-    {
       "query": "valentina acosta giraldo",
-      "views": 23
-    },
-    {
-      "query": "ほっと一息チャンネル",
-      "views": 17
+      "views": 22
     },
     {
       "query": "アーチェリー 美人",
-      "views": 16
+      "views": 21
     },
     {
-      "query": "目白押し",
-      "views": 11
+      "query": "ほっと一息チャンネル",
+      "views": 12
     },
     {
-      "query": "メートル",
+      "query": "ドアを選んでください",
       "views": 7
     },
     {
-      "query": "村祭り",
-      "views": 5
-    },
-    {
       "query": "tawon",
-      "views": 4
-    },
-    {
-      "query": "まさかのミステリー",
       "views": 4
     },
     {
@@ -47,10 +31,6 @@
       "views": 4
     },
     {
-      "query": "退職",
-      "views": 4
-    },
-    {
       "query": "hik",
       "views": 3
     },
@@ -59,20 +39,20 @@
       "views": 3
     },
     {
-      "query": "ともき",
-      "views": 3
-    },
-    {
       "query": "カラフルピーチ",
       "views": 3
     },
     {
-      "query": "手話通訳者全国統一試験 場面通訳",
+      "query": "ダイキ様",
       "views": 3
     },
     {
       "query": "羊 毛刈り",
       "views": 3
+    },
+    {
+      "query": "3dプリンター",
+      "views": 2
     },
     {
       "query": "d1",
@@ -101,7 +81,27 @@
     {
       "query": "にやんこ大戦争",
       "views": 2
+    },
+    {
+      "query": "はじめしゃちょーコンビニ",
+      "views": 2
+    },
+    {
+      "query": "ぴこみんず",
+      "views": 2
+    },
+    {
+      "query": "まさかのミステリー",
+      "views": 2
+    },
+    {
+      "query": "みそらくん",
+      "views": 2
+    },
+    {
+      "query": "アトリマコト",
+      "views": 2
     }
   ],
-  "updatedAt": "2026-12-21T04:27:54.200Z"
+  "updatedAt": "2026-12-28T05:08:40.055Z"
 }
