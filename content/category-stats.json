@@ -7,7 +7,7 @@
     "avgRetentionPercentage": 57.4
   },
   "文化": {
-    "totalViews": 8198,
+    "totalViews": 8200,
     "videoCount": 10,
     "format": "ranking",
     "avgViews": 820,
@@ -21,10 +21,10 @@
     "avgRetentionPercentage": 51.7
   },
   "歴史": {
-    "totalViews": 6239,
+    "totalViews": 6282,
     "videoCount": 12,
     "format": "simulation",
-    "avgViews": 520,
+    "avgViews": 524,
     "avgRetentionPercentage": 54.6
   },
   "ショートストーリー": {
@@ -70,10 +70,10 @@
     "avgRetentionPercentage": 65.6
   },
   "誕生秘話": {
-    "totalViews": 8931,
+    "totalViews": 8934,
     "videoCount": 12,
     "format": "qa",
-    "avgViews": 744,
+    "avgViews": 745,
     "avgRetentionPercentage": 68.2
   },
   "宇宙": {
@@ -168,7 +168,7 @@
     "avgRetentionPercentage": 49.3
   },
   "恐竜": {
-    "totalViews": 5044,
+    "totalViews": 5046,
     "videoCount": 6,
     "format": "ranking",
     "avgViews": 841,
@@ -182,10 +182,10 @@
     "avgRetentionPercentage": 64.7
   },
   "暗号": {
-    "totalViews": 3698,
+    "totalViews": 3699,
     "videoCount": 6,
     "format": "qa",
-    "avgViews": 616,
+    "avgViews": 617,
     "avgRetentionPercentage": 80.3
   },
   "錯覚": {
@@ -294,10 +294,10 @@
     "avgRetentionPercentage": 27.6
   },
   "電車": {
-    "totalViews": 2048,
+    "totalViews": 2218,
     "videoCount": 3,
     "format": "qa",
-    "avgViews": 683,
+    "avgViews": 739,
     "avgRetentionPercentage": null
   },
   "星座": {
@@ -364,17 +364,17 @@
     "avgRetentionPercentage": null
   },
   "方言": {
-    "totalViews": 1,
+    "totalViews": 2,
     "videoCount": 1,
     "format": "ranking",
-    "avgViews": 1,
+    "avgViews": 2,
     "avgRetentionPercentage": null
   },
   "怪談": {
-    "totalViews": 56,
+    "totalViews": 57,
     "videoCount": 1,
     "format": "qa",
-    "avgViews": 56,
+    "avgViews": 57,
     "avgRetentionPercentage": null
   }
 }
